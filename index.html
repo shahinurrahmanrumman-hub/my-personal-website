@@ -10,16 +10,11 @@
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://shahinurrahmanrumman-hub.github.io/my-personal-website/">
   <style>
-    :root {
-      --bg:#0b1220; --surface:#111c2e; --surface2:#152238; --line:rgba(226,232,240,.12);
-      --text:#f4f7fb; --muted:#aab7c9; --gold:#d8b56d; --gold2:#f0d79d;
-      --blue:#8db8d8; --radius:24px; --max:1120px;
-    }
-    *{box-sizing:border-box}
-    html{scroll-behavior:smooth;scroll-padding-top:100px}
+    :root{--bg:#0b1220;--surface:#111c2e;--surface2:#152238;--line:rgba(226,232,240,.12);--text:#f4f7fb;--muted:#aab7c9;--gold:#d8b56d;--gold2:#f0d79d;--blue:#8db8d8;--radius:24px;--max:1120px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:100px}
     body{margin:0;background:radial-gradient(ellipse at 12% 0%,#19324a 0,transparent 34%),radial-gradient(ellipse at 92% 32%,#332b22 0,transparent 28%),var(--bg);color:var(--text);font-family:Inter,"Noto Sans Bengali",system-ui,-apple-system,sans-serif;line-height:1.75}
     body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.12;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:44px 44px;mask-image:linear-gradient(to bottom,#000,transparent 80%)}
-    a{color:inherit} .wrap{width:min(var(--max),91%);margin-inline:auto;position:relative}
+    a{color:inherit}.wrap{width:min(var(--max),91%);margin-inline:auto;position:relative}
     .site-header{position:sticky;top:0;z-index:20;background:rgba(11,18,32,.88);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
     .nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
     .brand{font-size:1.08rem;font-weight:900;letter-spacing:.12em;color:var(--gold2);text-decoration:none;white-space:nowrap}
@@ -31,120 +26,75 @@
     .eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--gold2);font-size:.78rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase}
     .eyebrow:before{content:"";width:28px;height:1px;background:var(--gold)}
     h1{font-size:clamp(2.8rem,6.2vw,5.8rem);line-height:1.14;letter-spacing:-.045em;margin:20px 0 22px;font-weight:900}
-    .hero h1 span{display:block;color:var(--gold2)}
-    .intro{max-width:620px;color:var(--muted);font-size:clamp(1rem,1.5vw,1.15rem);margin:0}
+    .hero h1 span{display:block;color:var(--gold2)}.intro{max-width:620px;color:var(--muted);font-size:clamp(1rem,1.5vw,1.15rem);margin:0}
     .actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
     .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 19px;border-radius:999px;text-decoration:none;font-weight:750;border:1px solid var(--gold);background:var(--gold);color:#17202d;transition:transform .2s,box-shadow .2s}
-    .btn:hover{transform:translateY(-3px);box-shadow:0 12px 30px #d8b56d30}
-    .btn.secondary{background:transparent;color:var(--text);border-color:var(--line)}
-    .portrait-wrap{width:min(365px,100%);justify-self:center;position:relative}
-    .portrait-wrap:before{content:"";position:absolute;inset:-14px 14px 14px -14px;border:1px solid #d8b56d99;border-radius:34px}
+    .btn:hover{transform:translateY(-3px);box-shadow:0 12px 30px #d8b56d30}.btn.secondary{background:transparent;color:var(--text);border-color:var(--line)}
+    .portrait-wrap{width:min(365px,100%);justify-self:center;position:relative}.portrait-wrap:before{content:"";position:absolute;inset:-14px 14px 14px -14px;border:1px solid #d8b56d99;border-radius:34px}
     .portrait{position:relative;aspect-ratio:4/5;border-radius:28px;overflow:hidden;background:linear-gradient(145deg,#24364b,#111c2e);border:1px solid #ffffff25;box-shadow:0 30px 80px #0007}
-    .portrait img{width:100%;height:100%;object-fit:cover;display:block}
-    .portrait-caption{position:absolute;bottom:18px;left:18px;right:18px;padding:12px 16px;border:1px solid #ffffff22;border-radius:16px;background:#0b1220c9;backdrop-filter:blur(12px);font-size:.9rem;color:#f6e7c3}
-    .section{padding:62px 0}
-    .section-heading{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:25px}
+    .portrait img{width:100%;height:100%;object-fit:cover;display:block}.portrait-caption{position:absolute;bottom:18px;left:18px;right:18px;padding:12px 16px;border:1px solid #ffffff22;border-radius:16px;background:#0b1220c9;backdrop-filter:blur(12px);font-size:.9rem;color:#f6e7c3}
+    .section{padding:62px 0}.section-heading{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:25px}
     .kicker{color:var(--gold);font-size:.75rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;margin:0 0 5px}
-    h2{font-size:clamp(1.8rem,4vw,2.65rem);line-height:1.2;letter-spacing:-.035em;margin:0}
-    .section-sub{color:var(--muted);margin:8px 0 0}
+    h2{font-size:clamp(1.8rem,4vw,2.65rem);line-height:1.2;letter-spacing:-.035em;margin:0}.section-sub{color:var(--muted);margin:8px 0 0}
     .panel{background:linear-gradient(145deg,#17253aee,#101a2aee);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(22px,4vw,36px);box-shadow:0 18px 50px #0002}
-    .about-copy{color:#d3dce8;white-space:pre-line;margin:0;font-size:1.02rem}
-    .dream-note{margin-top:22px;padding:16px 18px;border-left:3px solid var(--gold);border-radius:0 14px 14px 0;background:#d8b56d12;color:#f0dfb9}
-    .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}
-    .card{height:100%;padding:24px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(145deg,#17253a,#101a2a);transition:transform .22s,border-color .22s,background .22s}
+    .about-copy{color:#d3dce8;white-space:pre-line;margin:0;font-size:1.02rem}.dream-note{margin-top:22px;padding:16px 18px;border-left:3px solid var(--gold);border-radius:0 14px 14px 0;background:#d8b56d12;color:#f0dfb9}
+    .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}.card{height:100%;padding:24px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(145deg,#17253a,#101a2a);transition:transform .22s,border-color .22s,background .22s}
     .card:hover{transform:translateY(-5px);border-color:#d8b56d77;background:linear-gradient(145deg,#1c2d43,#111d30)}
     .card-icon{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:#d8b56d18;color:var(--gold2);font-size:1.3rem;margin-bottom:17px}
-    .card h3{margin:0 0 8px;font-size:1.08rem}
-    .card p{margin:0;color:var(--muted)}
+    .card h3{margin:0 0 8px;font-size:1.08rem}.card p{margin:0;color:var(--muted)}
     .profile-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:18px}
-    .profile-item{padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:#ffffff05}
-    .profile-item strong{display:block;color:var(--gold2);font-size:.83rem;margin-bottom:3px}
-    .profile-item span{color:#dce4ef}
-    .journey-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
-    .quote{margin-top:20px;text-align:center;padding:24px;border:1px solid #d8b56d55;border-radius:20px;color:var(--gold2);font-size:1.15rem;background:linear-gradient(100deg,#d8b56d12,#8db8d812)}
-    .gallery-empty{grid-column:1/-1;padding:35px 20px;text-align:center;border:1px dashed #ffffff30;border-radius:20px;color:var(--muted);background:#ffffff05}
-    .gallery-empty strong{display:block;color:var(--text);font-size:1.05rem;margin-bottom:5px}
+    .profile-item{padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:#ffffff05}.profile-item strong{display:block;color:var(--gold2);font-size:.83rem;margin-bottom:3px}.profile-item span{color:#dce4ef}
+    .journey-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.quote{margin-top:20px;text-align:center;padding:24px;border:1px solid #d8b56d55;border-radius:20px;color:var(--gold2);font-size:1.15rem;background:linear-gradient(100deg,#d8b56d12,#8db8d812)}
+    .gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}
+    .gallery-item{position:relative;display:block;width:100%;padding:0;overflow:hidden;aspect-ratio:4/5;border:1px solid #d8b56d66;border-radius:19px;background:#111c2e;cursor:zoom-in;box-shadow:0 12px 30px #0003;transition:transform .25s,border-color .25s,box-shadow .25s}
+    .gallery-item:nth-child(5n+2),.gallery-item:nth-child(5n+4){aspect-ratio:4/4.5}
+    .gallery-item:hover{transform:translateY(-5px);border-color:var(--gold2);box-shadow:0 18px 40px #0006}
+    .gallery-item img{width:100%;height:100%;display:block;object-fit:cover;transition:transform .5s}.gallery-item:hover img{transform:scale(1.045)}
+    .gallery-caption{position:absolute;left:0;right:0;bottom:0;padding:34px 14px 13px;text-align:left;color:#fff;font-size:.9rem;font-weight:700;background:linear-gradient(transparent,#07101ee8)}
+    .gallery-count{color:var(--gold2);border:1px solid #d8b56d66;border-radius:999px;padding:5px 12px;font-size:.82rem;white-space:nowrap}
+    .lightbox{position:fixed;inset:0;z-index:1000;display:none;align-items:center;justify-content:center;padding:24px;background:rgba(3,7,14,.94);backdrop-filter:blur(12px)}
+    .lightbox.open{display:flex}.lightbox img{max-width:min(92vw,1100px);max-height:82vh;object-fit:contain;border:1px solid #d8b56d88;border-radius:12px;box-shadow:0 25px 80px #0009}
+    .lightbox-close{position:absolute;top:18px;right:22px;border:1px solid #d8b56d88;background:#111c2e;color:var(--gold2);border-radius:50%;width:44px;height:44px;font-size:1.5rem;cursor:pointer}
+    .lightbox-caption{position:absolute;bottom:18px;left:20px;right:20px;text-align:center;color:#f0d79d}
     .contact-panel{display:grid;grid-template-columns:.85fr 1.15fr;align-items:center;gap:28px;padding:clamp(24px,4vw,40px);border-radius:26px;background:linear-gradient(120deg,#1b2b40,#18283a 60%,#2a2a25);border:1px solid #d8b56d55}
-    .contact-panel p{color:var(--muted);margin:10px 0 0}
-    .social-links{display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-end}
+    .contact-panel p{color:var(--muted);margin:10px 0 0}.social-links{display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-end}
     .social-link{display:inline-flex;align-items:center;gap:9px;padding:11px 14px;border:1px solid var(--line);border-radius:13px;background:#ffffff08;text-decoration:none;font-weight:700;transition:transform .2s,border-color .2s}
-    .social-link:hover{transform:translateY(-3px);border-color:var(--gold)}
-    .social-link>span:first-child{color:var(--gold2);font-size:1.05rem} .external{color:#8090a5;font-size:.8rem}
+    .social-link:hover{transform:translateY(-3px);border-color:var(--gold)}.social-link>span:first-child{color:var(--gold2);font-size:1.05rem}.external{color:#8090a5;font-size:.8rem}
     .footer{padding:32px 0 45px;text-align:center;color:#8e9bae;font-size:.88rem;border-top:1px solid var(--line);margin-top:45px}
     .top-link{position:fixed;right:18px;bottom:20px;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--gold);color:#17202d;text-decoration:none;font-weight:900;box-shadow:0 8px 24px #0005;z-index:5}
-    .reveal{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease}
-    .reveal.visible{opacity:1;transform:none}
-    a:focus-visible{outline:2px solid var(--gold2);outline-offset:4px}
-    @media(max-width:800px){
-      .nav{padding:13px 0;align-items:flex-start;flex-direction:column;gap:10px}
-      .navlinks{width:100%;gap:0;justify-content:space-between;overflow-x:auto;padding-bottom:2px}
-      .navlinks a{font-size:.8rem;white-space:nowrap}
-      .nav-cta{padding:4px 9px}
-      .hero{min-height:0;grid-template-columns:1fr;gap:42px;padding:50px 0 65px}
-      .portrait-wrap{grid-row:1;width:min(270px,78%)}
-      .hero-copy{grid-row:2}
-      .grid,.journey-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-      .contact-panel{grid-template-columns:1fr}
-      .social-links{justify-content:flex-start}
-    }
-    @media(max-width:520px){
-      .wrap{width:min(100% - 34px,var(--max))}
-      .navlinks a{font-size:.73rem}
-      .grid,.journey-grid,.profile-grid{grid-template-columns:1fr}
-      .section{padding:44px 0}
-      .section-heading{align-items:flex-start;flex-direction:column}
-      .hero{padding-top:36px}
-      .portrait-wrap{width:min(235px,76%)}
-      .actions .btn{flex:1}
-      .panel{padding:21px}
-    }
-    @media(prefers-reduced-motion:reduce){
-      *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}
-      .reveal{opacity:1;transform:none}
-    }
+    .reveal{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease}.reveal.visible{opacity:1;transform:none}a:focus-visible,button:focus-visible{outline:2px solid var(--gold2);outline-offset:4px}
+    @media(max-width:800px){.nav{padding:13px 0;align-items:flex-start;flex-direction:column;gap:10px}.navlinks{width:100%;gap:0;justify-content:space-between;overflow-x:auto;padding-bottom:2px}.navlinks a{font-size:.8rem;white-space:nowrap}.nav-cta{padding:4px 9px}.hero{min-height:0;grid-template-columns:1fr;gap:42px;padding:50px 0 65px}.portrait-wrap{grid-row:1;width:min(270px,78%)}.hero-copy{grid-row:2}.grid,.journey-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.contact-panel{grid-template-columns:1fr}.social-links{justify-content:flex-start}.gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
+    @media(max-width:520px){.wrap{width:min(100% - 34px,var(--max))}.navlinks a{font-size:.73rem}.grid,.journey-grid,.profile-grid{grid-template-columns:1fr}.section{padding:44px 0}.section-heading{align-items:flex-start;flex-direction:column}.hero{padding-top:36px}.portrait-wrap{width:min(235px,76%)}.actions .btn{flex:1}.panel{padding:21px}.gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.gallery-item{border-radius:13px}.gallery-caption{font-size:.75rem;padding:25px 9px 9px}.lightbox{padding:12px}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
   </style>
 </head>
 <body id="top">
-  <header class="site-header">
-    <div class="wrap nav">
-      <a class="brand" href="#top">RUMMAN <span aria-hidden="true">✦</span></a>
-      <nav class="navlinks" aria-label="Main navigation">
-        <a href="#about">About</a><a href="#details">My World</a><a href="#journey">Journey</a><a href="#gallery">Gallery</a><a class="nav-cta" href="#contact">Contact ↗</a>
-      </nav>
-    </div>
-  </header>
-
+  <header class="site-header"><div class="wrap nav">
+    <a class="brand" href="#top">RUMMAN <span aria-hidden="true">✦</span></a>
+    <nav class="navlinks" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#details">My World</a><a href="#journey">Journey</a><a href="#gallery">Gallery</a><a class="nav-cta" href="#contact">Contact ↗</a>
+    </nav>
+  </div></header>
   <main class="wrap">
     <section class="hero">
-      <div class="hero-copy">
-        <div class="eyebrow">WELCOME TO MY WORLD</div>
+      <div class="hero-copy"><div class="eyebrow">WELCOME TO MY WORLD</div>
         <h1>শাহিনুর রহমান <span>রুম্মান</span></h1>
         <p class="intro">একজন শিক্ষার্থী ও হাসপাতালকর্মী। নতুন কিছু শেখা, অভিজ্ঞতা অর্জন এবং নিজের স্বপ্ন পূরণের পথে এগিয়ে চলাই আমার লক্ষ্য।</p>
-        <div class="actions">
-          <a class="btn" href="#about">আমার সম্পর্কে জানুন <span aria-hidden="true">↓</span></a>
-          <a class="btn secondary" href="#contact">যোগাযোগ করুন</a>
-        </div>
+        <div class="actions"><a class="btn" href="#about">আমার সম্পর্কে জানুন <span aria-hidden="true">↓</span></a><a class="btn secondary" href="#contact">যোগাযোগ করুন</a></div>
       </div>
-      <div class="portrait-wrap">
-        <div class="portrait">
-          <img src="profile.jpg" alt="শাহিনুর রহমান রুম্মান" loading="eager" decoding="async">
-          <div class="portrait-caption">শাহিনুর রহমান রুম্মান · Personal Portfolio</div>
-        </div>
-      </div>
+      <div class="portrait-wrap"><div class="portrait">
+        <img src="profile.jpg" alt="শাহিনুর রহমান রুম্মান" loading="eager" decoding="async">
+        <div class="portrait-caption">শাহিনুর রহমান রুম্মান · Personal Portfolio</div>
+      </div></div>
     </section>
-
     <section class="section reveal" id="about">
       <div class="section-heading"><div><p class="kicker">A LITTLE INTRODUCTION</p><h2>About Me <span style="color:var(--gold)">✦</span></h2><p class="section-sub">আমার পরিচয়, চিন্তা ও জীবনের লক্ষ্য।</p></div></div>
-      <div class="panel">
-        <p class="about-copy">আসসালামু আলাইকুম! আমি শাহিনুর রহমান রুম্মান। আমি একজন শিক্ষার্থী এবং পাশাপাশি একটি হাসপাতালে কর্মরত। পড়াশোনার পাশাপাশি কাজের মাধ্যমে নিজেকে দক্ষ করে তোলা, নতুন অভিজ্ঞতা অর্জন করা এবং জীবনে এগিয়ে যাওয়াই আমার মূল লক্ষ্য।
-
+      <div class="panel"><p class="about-copy">আসসালামু আলাইকুম! আমি শাহিনুর রহমান রুম্মান। আমি একজন শিক্ষার্থী এবং পাশাপাশি একটি হাসপাতালে কর্মরত। পড়াশোনার পাশাপাশি কাজের মাধ্যমে নিজেকে দক্ষ করে তোলা, নতুন অভিজ্ঞতা অর্জন করা এবং জীবনে এগিয়ে যাওয়াই আমার মূল লক্ষ্য।
 আমি বিশ্বাস করি, জীবনে সফল হতে হলে পরিশ্রম, সততা, ধৈর্য এবং আত্মবিশ্বাসের কোনো বিকল্প নেই। প্রতিদিন নতুন কিছু শেখার চেষ্টা করি এবং নিজের স্বপ্নগুলো পূরণের জন্য নিরলসভাবে কাজ করে যাচ্ছি।
-
 আমি সবসময় ইতিবাচক চিন্তা করতে পছন্দ করি। মানুষের সঙ্গে ভালো ব্যবহার করা, নিজের দায়িত্ব সঠিকভাবে পালন করা এবং নিজের পরিচয়কে সম্মানের সঙ্গে তুলে ধরাই আমার কাছে গুরুত্বপূর্ণ।</p>
         <div class="dream-note"><strong>আমার স্বপ্ন:</strong> নিজের যোগ্যতায় জীবনে প্রতিষ্ঠিত হওয়া এবং পরিবার ও সমাজের জন্য ভালো কিছু করা।</div>
       </div>
     </section>
-
     <section class="section reveal" id="details">
       <div class="section-heading"><div><p class="kicker">WHAT DEFINES ME</p><h2>My World</h2><p class="section-sub">যে বিষয়গুলো আমাকে অনুপ্রাণিত করে।</p></div></div>
       <div class="grid">
@@ -152,8 +102,7 @@
         <article class="card"><div class="card-icon">◇</div><h3>Dreams</h3><p>নিজের যোগ্যতায় প্রতিষ্ঠিত হওয়া এবং পরিবার ও সমাজের জন্য ভালো কিছু করা।</p></article>
         <article class="card"><div class="card-icon">⌁</div><h3>Values</h3><p>পরিশ্রম, সততা, ধৈর্য ও আত্মবিশ্বাস।</p></article>
       </div>
-      <div class="panel" style="margin-top:18px">
-        <h3 style="margin:0 0 14px">✨ আমার পরিচয়</h3>
+      <div class="panel" style="margin-top:18px"><h3 style="margin:0 0 14px">✨ আমার পরিচয়</h3>
         <div class="profile-grid">
           <div class="profile-item"><strong>নাম</strong><span>শাহিনুর রহমান রুম্মান</span></div>
           <div class="profile-item"><strong>পেশা</strong><span>শিক্ষার্থী ও হাসপাতালকর্মী</span></div>
@@ -162,7 +111,6 @@
         </div>
       </div>
     </section>
-
     <section class="section reveal" id="journey">
       <div class="section-heading"><div><p class="kicker">LEARNING & GROWTH</p><h2>My Journey</h2><p class="section-sub">শেখা, কাজ ও স্বপ্ন পূরণের পথে আমার যাত্রা।</p></div></div>
       <div class="grid journey-grid">
@@ -174,46 +122,121 @@
       </div>
       <div class="quote">“পরিশ্রমই সফলতার চাবিকাঠি।”</div>
     </section>
-
     <section class="section reveal" id="gallery">
-      <div class="section-heading"><div><p class="kicker">MOMENTS & MEMORIES</p><h2>My Gallery <span style="color:var(--gold)">♡</span></h2><p class="section-sub">আমার কিছু প্রিয় মুহূর্তের ছবি।</p></div></div>
-      <div class="gallery-empty"><strong>Gallery is getting ready</strong>তোমার পছন্দের ছবিগুলো দিলে এখানে সুন্দর Photo Gallery সাজিয়ে দেওয়া যাবে।</div>
+      <div class="section-heading"><div><p class="kicker">MOMENTS & MEMORIES</p><h2>My Gallery <span style="color:var(--gold)">♡</span></h2><p class="section-sub">আমার জীবনের কিছু প্রিয় মুহূর্ত—প্রতিটি ছবির পেছনে আছে একটি গল্প।</p></div><span class="gallery-count">১৫টি ছবি</span></div>
+      <div class="gallery">
+        <button class="gallery-item" type="button" data-full="gallery-01.jpg" data-caption="A Formal Moment" aria-label="ছবি বড় করে দেখুন: A Formal Moment">
+          <img src="gallery-01.jpg" alt="A Formal Moment" loading="lazy" decoding="async">
+          <span class="gallery-caption">A Formal Moment</span>
+        </button>
+        <button class="gallery-item" type="button" data-full="gallery-02.jpg" data-caption="Portrait in Blue" aria-label="ছবি বড় করে দেখুন: Portrait in Blue">
+          <img src="gallery-02.jpg" alt="Portrait in Blue" loading="lazy" decoding="async">
+          <span class="gallery-caption">Portrait in Blue</span>
+        </button>
+        <button class="gallery-item" type="button" data-full="gallery-03.jpg" data-caption="A Confident Look" aria-label="ছবি বড় করে দেখুন: A Confident Look">
+          <img src="gallery-03.jpg" alt="A Confident Look" loading="lazy" decoding="async">
+          <span class="gallery-caption">A Confident Look</span>
+        </button>
+        <button class="gallery-item" type="button" data-full="gallery-04.jpg" data-caption="Classic Style" aria-label="ছবি বড় করে দেখুন: Classic Style">
+          <img src="gallery-04.jpg" alt="Classic Style" loading="lazy" decoding="async">
+          <span class="gallery-caption">Classic Style</span>
+        </button>
+        <button class="gallery-item" type="button" data-full="gallery-05.jpg" data-caption="A Special Portrait" aria-label="ছবি বড় করে দেখুন: A Special Portrait">
+          <img src="gallery-05.jpg" alt="A Special Portrait" loading="lazy" decoding="async">
+          <span class="gallery-caption">A Special Portrait</span>
+        </button>
+        <button class="gallery-item" type="button" data-full="gallery-06.jpg" data-caption="Friends & Memories" aria-label="ছবি বড় করে দেখুন: Friends & Memories">
+          <img src="gallery-06.jpg" alt="Friends & Memories" loading="lazy" decoding="async">
+          <span class="gallery-caption">Friends & Memories</span>
+        </button>
+        <button class="gallery-item" type="button" data-full="gallery-07.jpg" data-caption="Togetherness" aria-label="ছবি বড় করে দেখুন: Togetherness">
+          <img src="gallery-07.jpg" alt="Togetherness" loading="lazy" decoding="async">
+          <span class="gallery-caption">Togetherness</span>
+        </button>
+        <button class="gallery-item" type="button" data-full="gallery-08.jpg" data-caption="A Peaceful Escape" aria-label="ছবি বড় করে দেখুন: A Peaceful Escape">
+          <img src="gallery-08.jpg" alt="A Peaceful Escape" loading="lazy" decoding="async">
+          <span class="gallery-caption">A Peaceful Escape</span>
+        </button>
+        <button class="gallery-item" type="button" data-full="gallery-09.jpg" data-caption="A Relaxed Moment" aria-label="ছবি বড় করে দেখুন: A Relaxed Moment">
+          <img src="gallery-09.jpg" alt="A Relaxed Moment" loading="lazy" decoding="async">
+          <span class="gallery-caption">A Relaxed Moment</span>
+        </button>
+        <button class="gallery-item" type="button" data-full="gallery-10.jpg" data-caption="Greenery & Memories" aria-label="ছবি বড় করে দেখুন: Greenery & Memories">
+          <img src="gallery-10.jpg" alt="Greenery & Memories" loading="lazy" decoding="async">
+          <span class="gallery-caption">Greenery & Memories</span>
+        </button>
+        <button class="gallery-item" type="button" data-full="gallery-11.jpg" data-caption="A Day to Remember" aria-label="ছবি বড় করে দেখুন: A Day to Remember">
+          <img src="gallery-11.jpg" alt="A Day to Remember" loading="lazy" decoding="async">
+          <span class="gallery-caption">A Day to Remember</span>
+        </button>
+        <button class="gallery-item" type="button" data-full="gallery-12.jpg" data-caption="A Moment of Joy" aria-label="ছবি বড় করে দেখুন: A Moment of Joy">
+          <img src="gallery-12.jpg" alt="A Moment of Joy" loading="lazy" decoding="async">
+          <span class="gallery-caption">A Moment of Joy</span>
+        </button>
+        <button class="gallery-item" type="button" data-full="gallery-13.jpg" data-caption="Friends in Nature" aria-label="ছবি বড় করে দেখুন: Friends in Nature">
+          <img src="gallery-13.jpg" alt="Friends in Nature" loading="lazy" decoding="async">
+          <span class="gallery-caption">Friends in Nature</span>
+        </button>
+        <button class="gallery-item" type="button" data-full="gallery-14.jpg" data-caption="Exploring Together" aria-label="ছবি বড় করে দেখুন: Exploring Together">
+          <img src="gallery-14.jpg" alt="Exploring Together" loading="lazy" decoding="async">
+          <span class="gallery-caption">Exploring Together</span>
+        </button>
+        <button class="gallery-item" type="button" data-full="gallery-15.jpg" data-caption="Travel Memories" aria-label="ছবি বড় করে দেখুন: Travel Memories">
+          <img src="gallery-15.jpg" alt="Travel Memories" loading="lazy" decoding="async">
+          <span class="gallery-caption">Travel Memories</span>
+        </button>
+      </div>
     </section>
-
     <section class="section reveal" id="contact">
       <div class="contact-panel">
         <div><p class="kicker">LET'S CONNECT</p><h2>যোগাযোগ করুন</h2><p>আমার সঙ্গে যোগাযোগ করতে অথবা সোশ্যাল মিডিয়ায় যুক্ত হতে নিচের লিংকগুলো ব্যবহার করুন।</p></div>
         <div class="social-links">
           <a class="social-link wa" href="https://wa.me/8801770100837" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">◉</span>WhatsApp<span class="external" aria-hidden="true">↗</span></a>
-<a class="social-link fb" href="https://www.facebook.com/share/19rYa9TueB/" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">f</span>Facebook<span class="external" aria-hidden="true">↗</span></a>
-<a class="social-link tt" href="https://www.tiktok.com/@rumman_r8_m8" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">♪</span>TikTok<span class="external" aria-hidden="true">↗</span></a>
-<a class="social-link yt" href="https://www.youtube.com/@RM.Entertainment58" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">▶</span>YouTube<span class="external" aria-hidden="true">↗</span></a>
-<a class="social-link mail" href="https://mail.google.com/mail/?view=cm&fs=1&to=Mdrummanahmed306%40gmail.com" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">✉</span>Email<span class="external" aria-hidden="true">↗</span></a>
-<a class="social-link tg" href="https://t.me/Rumman8058" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">➤</span>Telegram<span class="external" aria-hidden="true">↗</span></a>
-<a class="social-link ig" href="https://www.instagram.com/shahinurrahmanrumman/" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">◎</span>Instagram<span class="external" aria-hidden="true">↗</span></a>
+          <a class="social-link fb" href="https://www.facebook.com/share/19rYa9TueB/" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">f</span>Facebook<span class="external" aria-hidden="true">↗</span></a>
+          <a class="social-link tt" href="https://www.tiktok.com/@rumman_r8_m8" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">♪</span>TikTok<span class="external" aria-hidden="true">↗</span></a>
+          <a class="social-link yt" href="https://www.youtube.com/@RM.Entertainment58" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">▶</span>YouTube<span class="external" aria-hidden="true">↗</span></a>
+          <a class="social-link mail" href="https://mail.google.com/mail/?view=cm&fs=1&to=Mdrummanahmed306%40gmail.com" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">✉</span>Email<span class="external" aria-hidden="true">↗</span></a>
+          <a class="social-link tg" href="https://t.me/Rumman8058" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">➤</span>Telegram<span class="external" aria-hidden="true">↗</span></a>
+          <a class="social-link ig" href="https://www.instagram.com/shahinurrahmanrumman/" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">◎</span>Instagram<span class="external" aria-hidden="true">↗</span></a>
         </div>
       </div>
     </section>
   </main>
-
   <footer class="wrap footer">© <span id="year">2026</span> Shahinur Rahman Rumman · Made with care ✦</footer>
   <a class="top-link" href="#top" aria-label="Back to top">↑</a>
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="ছবি বড় করে দেখুন">
+    <button class="lightbox-close" type="button" aria-label="বন্ধ করুন">×</button>
+    <img id="lightbox-image" src="" alt="">
+    <div class="lightbox-caption" id="lightbox-caption"></div>
+  </div>
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
     const revealItems = document.querySelectorAll('.reveal');
     if ('IntersectionObserver' in window) {
       const observer = new IntersectionObserver((entries) => {
         entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('visible');
-            observer.unobserve(entry.target);
-          }
+          if (entry.isIntersecting) { entry.target.classList.add('visible'); observer.unobserve(entry.target); }
         });
       }, { threshold: 0.08 });
       revealItems.forEach((item) => observer.observe(item));
-    } else {
-      revealItems.forEach((item) => item.classList.add('visible'));
-    }
+    } else { revealItems.forEach((item) => item.classList.add('visible')); }
+
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImage = document.getElementById('lightbox-image');
+    const lightboxCaption = document.getElementById('lightbox-caption');
+    const closeLightbox = () => { lightbox.classList.remove('open'); lightboxImage.src = ''; document.body.style.overflow = ''; };
+    document.querySelectorAll('.gallery-item').forEach((item) => {
+      item.addEventListener('click', () => {
+        lightboxImage.src = item.dataset.full;
+        lightboxImage.alt = item.dataset.caption;
+        lightboxCaption.textContent = item.dataset.caption;
+        lightbox.classList.add('open');
+        document.body.style.overflow = 'hidden';
+      });
+    });
+    document.querySelector('.lightbox-close').addEventListener('click', closeLightbox);
+    lightbox.addEventListener('click', (event) => { if (event.target === lightbox) closeLightbox(); });
+    document.addEventListener('keydown', (event) => { if (event.key === 'Escape') closeLightbox(); });
   </script>
 </body>
 </html>
