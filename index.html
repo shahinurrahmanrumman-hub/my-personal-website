@@ -60,7 +60,16 @@
     .contact-panel p{color:var(--muted);margin:10px 0 0}.social-links{display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-end}
     .social-link{display:inline-flex;align-items:center;gap:9px;padding:11px 14px;border:1px solid var(--line);border-radius:13px;background:#ffffff08;text-decoration:none;font-weight:700;transition:transform .2s,border-color .2s}
     .social-link:hover{transform:translateY(-3px);border-color:var(--gold)}.social-link>span:first-child{color:var(--gold2);font-size:1.05rem}.external{color:#8090a5;font-size:.8rem}
-    .footer{padding:32px 0 45px;text-align:center;color:#8e9bae;font-size:.88rem;border-top:1px solid var(--line);margin-top:45px}
+    .footer{margin-top:58px;padding:0 0 30px;color:#aab7c9;font-size:.9rem}
+    .footer-card{position:relative;overflow:hidden;text-align:center;padding:34px 22px 24px;border:1px solid #d8b56d55;border-radius:24px;background:radial-gradient(ellipse at 50% 0%,#d8b56d18,transparent 62%),linear-gradient(145deg,#17253a,#0e1929);box-shadow:0 18px 50px #0003}
+    .footer-card:before,.footer-card:after{content:"✦";position:absolute;top:24px;color:#d8b56d88;font-size:1rem}
+    .footer-card:before{left:24px}.footer-card:after{right:24px}
+    .footer-name{margin:0;color:var(--gold2);font-size:clamp(1.25rem,3vw,1.65rem);font-weight:850;letter-spacing:.025em}
+    .footer-tagline{margin:5px 0 20px;color:#aab7c9;font-size:.88rem}
+    .footer-made{display:inline-flex;align-items:center;gap:7px;padding:7px 14px;border:1px solid #d8b56d55;border-radius:999px;background:#d8b56d12;color:#f0d79d;font-size:.83rem}
+    .footer-divider{height:1px;width:min(420px,85%);margin:22px auto 15px;background:linear-gradient(90deg,transparent,#d8b56d88,transparent)}
+    .footer-copy{margin:0;color:#8e9bae;font-size:.8rem}.footer-copy strong{color:#d8b56d;font-weight:700}
+    @media(max-width:520px){.footer{margin-top:38px;padding-bottom:20px}.footer-card{padding:30px 16px 21px}.footer-card:before{left:13px}.footer-card:after{right:13px}}
     .top-link{position:fixed;right:18px;bottom:20px;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--gold);color:#17202d;text-decoration:none;font-weight:900;box-shadow:0 8px 24px #0005;z-index:5}
     .reveal{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease}.reveal.visible{opacity:1;transform:none}a:focus-visible,button:focus-visible{outline:2px solid var(--gold2);outline-offset:4px}
     @media(max-width:800px){.nav{padding:13px 0;align-items:flex-start;flex-direction:column;gap:10px}.navlinks{width:100%;gap:0;justify-content:space-between;overflow-x:auto;padding-bottom:2px}.navlinks a{font-size:.8rem;white-space:nowrap}.nav-cta{padding:4px 9px}.hero{min-height:0;grid-template-columns:1fr;gap:42px;padding:50px 0 65px}.portrait-wrap{grid-row:1;width:min(270px,78%)}.hero-copy{grid-row:2}.grid,.journey-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.contact-panel{grid-template-columns:1fr}.social-links{justify-content:flex-start}.gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
@@ -202,7 +211,15 @@
       </div>
     </section>
   </main>
-  <footer class="wrap footer">© <span id="year">2026</span> Shahinur Rahman Rumman · Made with care ✦</footer>
+  <footer class="wrap footer">
+    <div class="footer-card">
+      <p class="footer-name">Shahinur Rahman Rumman</p>
+      <p class="footer-tagline">আমার পথচলা, স্বপ্ন ও ভালো লাগার ছোট্ট অনলাইন ঠিকানা</p>
+      <span class="footer-made"><span aria-hidden="true">♥</span> Made with Care <span aria-hidden="true">✦</span></span>
+      <div class="footer-divider" aria-hidden="true"></div>
+      <p class="footer-copy">Copyright © <span id="year">2026</span> <strong>Shahinur Rahman Rumman</strong>. All Rights Reserved.</p>
+    </div>
+  </footer>
   <a class="top-link" href="#top" aria-label="Back to top">↑</a>
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="ছবি বড় করে দেখুন">
     <button class="lightbox-close" type="button" aria-label="বন্ধ করুন">×</button>
